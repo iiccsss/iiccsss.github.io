@@ -1,6 +1,6 @@
 ---
 layout: about
-title: About
+title: about
 permalink: /
 subtitle: International Interdisciplinary Computational Cognitive Science Summer School
 
