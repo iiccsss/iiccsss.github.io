@@ -5,6 +5,9 @@ nav: true
 nav_order: 7
 dropdown: true
 children:
+  - title: IICCSSS 2026
+    permalink: /2026/
+  - title: divider
   - title: IICCSSS 2025
     permalink: /2025/
   - title: divider
